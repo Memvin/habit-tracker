@@ -44,11 +44,11 @@ Open folder → right-click `index.html` → **Open with Live Server**.
 ---
 
 ## Screenshots
-Replace with your own:
 
-- `screenshots/habit-tracker-main.png`  
-- `screenshots/habit-tracker-add-toggle.png`  
-- `screenshots/habit-tracker-manage-data.png`
+![Main UI](./screenshots/habit-tracker-main.png)
+![Add & Toggle](./screenshots/habit-tracker-add-toggle.png)
+![Manage Data](./screenshots/habit-tracker-manage-data.png)
+
 
 ---
 
@@ -70,5 +70,16 @@ Replace with your own:
 This project gave me practical experience building a complete small application using only HTML, CSS and vanilla JavaScript. I planned the structure first and kept the logic inside a single `app.js` file, which helped me understand how to manage state without using any frameworks. The biggest learning point was using a `state` object and a `render()` function to rebuild the UI based on that state, similar to how modern libraries handle updates.
 
 Working with dates, localStorage and JSON export/import helped me understand how browsers store data and how to validate simple user data. Deploying to GitHub Pages completed the full workflow from local coding to a live site. If I expand this project, I would add analytics (such as completion percentages) and optional themes. Overall, this assignment strengthened my confidence working with vanilla JavaScript and building deployable front-end applications.
+
+---
+
+## Demo Video (3–5 minutes)
+
+Submitted via Canvas
+
+- 00:00–00:30 Intro  
+- 00:30–01:15 Overview  
+- 01:15–02:45 Demo (add habit, toggle days, streak, export/import)  
+- 02:45–03:30 Reflection and wrap-up
 
 ---
